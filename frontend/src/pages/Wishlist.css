@@ -1,0 +1,18 @@
+.wishlist-page h2 {
+    color: #333;
+}
+
+.wishlist-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.wishlist-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1) !important;
+}
+
+.empty-wishlist i {
+    opacity: 0.6;
+}
